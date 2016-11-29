@@ -9,7 +9,7 @@
 ### Installation
 Pour Windows et Mac il va falloir re-télécharger electron vu que la version fournis avec le dépôt est la version linux.
 
-Commencer par clone le client normalement :
+Commencer par cloner le client normalement :
 
 `git clone -b client https://github.com/Jean-Phillipe/LatexDragon`
 
