@@ -2,7 +2,7 @@
 ### (aussi appelé LibreDragon parcequ'on c'est planté)
 
 * [Qu'est-ce que LatexDragon ?](https://github.com)
-* [Manuel d'installation](https://github.com/Jean-Phillipe/LatexDragon/wiki/)
+* [Manuel d'installation](https://github.com/Jean-Phillipe/LatexDragon/wiki/Manuel-d'installation)
 * Manuel d'utilisation
 * Architecture
 * Explication du code
