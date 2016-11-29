@@ -1,8 +1,8 @@
 # Bienvenue sur le wiki de LatexDragon 
 ### (aussi appelé LibreDragon parcequ'on c'est planté)
 
-* [Qu'est-ce que LatexDragon ?] (https://github.com)
-* Manuel d'intallation
+* [Qu'est-ce que LatexDragon ?](https://github.com)
+* [Manuel d'installation](https://github.com/Jean-Phillipe/LatexDragon/wiki/)
 * Manuel d'utilisation
 * Architecture
 * Explication du code
