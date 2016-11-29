@@ -3,7 +3,7 @@
 
 * [Qu'est-ce que LatexDragon ?](https://github.com)
 * [Manuel d'installation](https://github.com/Jean-Phillipe/LatexDragon/wiki/Manuel-d'installation)
-* Manuel d'utilisation
+* [Manuel d'utilisation](https://github.com/Jean-Phillipe/LatexDragon/wiki/Manuel-d'utilisation)
 * Architecture
 * Explication du code
 * Explications avancée
