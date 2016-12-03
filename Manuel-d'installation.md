@@ -3,7 +3,7 @@
 ### Prérequis
 [Node.js](https://nodejs.org/en/)
 
-PS: Les versions d'electron et electron-packager présente dans le dépôt (dans le dossier nodes_modules) sont les versions linux.
+**PS:** Les versions d'electron et electron-packager présente dans le dépôt (dans le dossier nodes_modules) sont les versions linux.
 
 ## Linux
 
