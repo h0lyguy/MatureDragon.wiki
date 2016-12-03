@@ -11,3 +11,24 @@ Le client reçoit donc la réponse du serveur, la réponse est traité par la fo
 PS: ces fonction n’existe pas c'est juste un exemple pour illustrer comment fonctionne la communication entre le client et le serveur.
 
 # Architecture client
+
+### Fonctionnement général
+
+Le client utilisant electron est divisé en 2 processus, le processus main et le/les processus renderer (chaque fenêtre est un processus renderer différent).
+Le processus main et gérer par main.js il est principalement responsable de créer les fenêtre de l'application.
+Les processus renderer sont quand a eux responsable du fonctionnement de l'application.
+
+Le client est composé d'une fenêtre gérant la majorité de l'application, la deuxième fenêtre est utilisé seulement pour l'affichage de la documentation.
+
+
+La fenêtre principal est composé d'index.html qui contient seulement le header de la page. Le contenu du reste de l'app est contenu dans 3 fichiers HTML (game.html, settings.html, help.html) qui ont chacun un rôle différents qui sont comme différents onglets qui compose l'application (appelé "tab" dans la documentation). Le fichier index.html contient une balise `<div>` de classe `main` dans laquelle est chargé le contenu du fichier HTML correspondant à "l'onglet" en cours d'utilisation.
+A chaque fois qu'on change d'onglet on charge le fichier html correspondant. L'objet Application (Application.js) s'occupe de gérer l'application et entre autre le chargement des onglets.
+
+Chaque onglet est ensuite gérer par un script différent.
+* L'onglet GAME est gérer par GameHandler.js (qui s'occupe de MouseClickHandler et DragNDropHandler).
+* L'onglet SETTINGS est gérer par SettingsHandler.js.
+* Les onglet HELP et DOC ne sont gérer par aucun script car ils n'ont pas de fonctionnalité spécifique ils affichent juste le contenu d'un fichier HTML. (l'onglet DOC à sa propre fenêtre et n'est donc pas chargé dans la fenêtre principal).
+
+### L'objet Application
+
+L'objet application s'occupe de gérer le bon fonctionnement de l'application, c'est en quelque sorte le noyau de l’application. Il s'occupe de gérer l'état des onglets, il charge les onglets et une fois chargé s'occupe d'appliquer les script nécessaire au bon fonctionnement de l'onglet. Application s'occupe aussi de la communication avec le processus principal pour l'ouverture de nouvelles fenêtres (principalement la fenêtre DOC).
