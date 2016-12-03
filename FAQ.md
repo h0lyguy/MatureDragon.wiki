@@ -10,6 +10,6 @@ En ce basant sur le projet [Kraken-Free-Dragon](https://github.com/pja35/Kraken-
 
 LatexDragon est divisé en 2 application, un serveur et un client.
 
-Le client utilise le framework [electron]() permettant de développer une application de bureau en utilisant les technologies du web (javascript, html, css). Le client utilise aussi les api [Bootstrap](https://getbootstrap.com/) et [jQuery](https://jquery.com/).
+Le client utilise le framework [electron]() permettant de développer une application de bureau en utilisant les technologies du web (javascript, html, css). Le client utilise aussi les api [Bootstrap](https://getbootstrap.com/), [jQuery](https://jquery.com/) et [MathJax](https://www.mathjax.org/).
 
 Le serveur est un serveur REST en java utilisant [Apache Tomcat](https://tomcat.apache.org/) et [Jersey](https://jersey.java.net/).
