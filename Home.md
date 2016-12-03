@@ -8,4 +8,4 @@
 * Explication du code
 * Explications avancée
 * Bugs connu
-* Amélioration du projet
+* [Améliorations du projet](https://github.com/Jean-Phillipe/LatexDragon/wiki/Am%C3%A9liorations-du-projet)
