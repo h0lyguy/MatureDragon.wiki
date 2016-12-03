@@ -4,7 +4,7 @@ LatexDragon est un projet open source ayant pour but la création d'une applicat
 
 # Les objectifs du projet
 
-En ce basant sur le projet [Kraken-Free-Dragon](https://github.com/pja35/Kraken-Free-Dragon) l'objectif de ce projet est de développer une interface en Latex, via MathJax, en JavaScript. Le but de ce projet est de reprendre Kraken-Free-Dragon et proposer un GUI plus travaillé que le GUI rudimentaire du projet de base.
+En ce basant sur le projet [Kraken-Free-Dragon](https://github.com/pja35/Kraken-Free-Dragon) l'objectif de ce projet est de développer une interface en Latex, via MathJax, en JavaScript. Le but de ce projet est de reprendre Kraken-Free-Dragon et proposer une GUI plus travaillé que la GUI rudimentaire du projet de base.
 
 # Outils utilisé
 
