@@ -5,7 +5,5 @@
 * [Manuel d'installation](https://github.com/Jean-Phillipe/LatexDragon/wiki/Manuel-d'installation)
 * [Manuel d'utilisation](https://github.com/Jean-Phillipe/LatexDragon/wiki/Manuel-d'utilisation)
 * [Architecture](https://github.com/Jean-Phillipe/LatexDragon/wiki/Architecture)
-* Explication du code
-* Explications avancée
 * Bugs connu
 * [Améliorations du projet](https://github.com/Jean-Phillipe/LatexDragon/wiki/Am%C3%A9liorations-du-projet)
