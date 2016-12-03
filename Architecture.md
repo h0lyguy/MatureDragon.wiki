@@ -8,7 +8,7 @@ Un exemple de communication entre le client et le serveur serais un bouton dans 
 Le serveur lui dispose d'une méthode s'occupant des requêtes de type GET pour cette URL spécifique. Cette méthode traite la requête et renvoie un objet JSON sous forme d'une chaîne de caractère.
 Le client reçoit donc la réponse du serveur, la réponse est traité par la fonction reponseDuServeur() qui récupère la chaîne de caractère, la transforme en objet JSON et fait quelque chose avec.
 
-PS: ces fonction n’existe pas c'est juste un exemple pour illustrer comment fonctionne la communication entre le client et le serveur.
+PS: ces fonctions n’existent pas c'est juste un exemple pour illustrer comment fonctionne la communication entre le client et le serveur.
 
 # Architecture client
 
