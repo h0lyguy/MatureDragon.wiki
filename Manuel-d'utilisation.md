@@ -28,6 +28,12 @@ Utiliser electron-packager :
 
 `electron-packager . LibreDragon`
 
-Pour plus d'information consulter la documentation d'[electron](https://github.com/electron/electron/tree/master/docs) et [electron-packager](https://github.com/electron-userland/electron-packager)
+Pour plus d'information consulter la documentation d'[electron](https://github.com/electron/electron/tree/master/docs) et [electron-packager](https://github.com/electron-userland/electron-packager).
 
 # Server
+
+Lancer le serveur avec :
+
+`gradle tomcatRunWar`
+
+Le serveur sera lancé sur l'url `http://localhost:8080/LibreDragon` et contient aussi la documentation du serveur.
