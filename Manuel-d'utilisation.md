@@ -1,6 +1,6 @@
 # Client
 
-Pour lancer le serveur taper dans une console à partir du dossier du client :
+Pour lancer le client taper dans une console à partir du dossier du client :
 
 `./node_modules/.bin/electron .`
 
