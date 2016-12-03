@@ -30,7 +30,7 @@ Utiliser electron-packager :
 
 Pour plus d'information consulter la documentation d'[electron](https://github.com/electron/electron/tree/master/docs) et [electron-packager](https://github.com/electron-userland/electron-packager).
 
-PS: vous pouvez installer electron globalement avec :
+**PS:** vous pouvez installer electron globalement avec :
 `npm install electron -g`
 
 # Server
