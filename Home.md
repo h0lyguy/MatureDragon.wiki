@@ -7,3 +7,4 @@
 * [Architecture](https://github.com/Jean-Phillipe/LatexDragon/wiki/Architecture)
 * [Bugs connu](https://github.com/Jean-Phillipe/LatexDragon/wiki/Bugs-connu)
 * [Améliorations du projet](https://github.com/Jean-Phillipe/LatexDragon/wiki/Am%C3%A9liorations-du-projet)
+* [Nous contacter](https://github.com/Jean-Phillipe/LatexDragon/wiki/Contact)
