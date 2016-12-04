@@ -8,6 +8,8 @@
 
 * Finir le drag n drop.
 
+* Construire la sidebar de l'onglet de jeu à partir de toutes les formules présente sur le client.
+
 * Double clique pour supprimer les parenthèses.
 
 # Améliorations serveur
