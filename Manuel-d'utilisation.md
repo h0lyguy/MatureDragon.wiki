@@ -33,6 +33,8 @@ Pour plus d'information consulter la documentation d'[electron](https://github.c
 **PS:** vous pouvez installer electron globalement avec :
 `npm install electron -g`
 
+Vous avez aussi besoin d'une connexion a internet car MathJax est récupéré sur un CDN.
+
 # Server
 
 Lancer le serveur avec :
