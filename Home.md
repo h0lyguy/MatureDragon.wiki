@@ -1,5 +1,5 @@
 # Bienvenue sur le wiki de LatexDragon 
-### (aussi appelé LibreDragon parcequ'on s'est planté)
+### (aussi appelé LibreDragon)
 
 Faite pas attention au fautes d'orthographes.
 
