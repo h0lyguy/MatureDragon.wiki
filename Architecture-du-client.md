@@ -1,4 +1,4 @@
-# Architecture client
+# Architecture du client
 
 ### Fonctionnement général
 
