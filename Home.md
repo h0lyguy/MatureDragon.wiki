@@ -11,6 +11,8 @@
 * [Améliorations du projet](https://github.com/Jean-Phillipe/LatexDragon/wiki/Am%C3%A9liorations-du-projet)
 * [Nous contacter](https://github.com/Jean-Phillipe/LatexDragon/wiki/Contact)
 
+*[Requêtes coté serveur](https://github.com/huacayacauh/LatexDragon/wiki/Requ%C3%AAtes-cot%C3%A9-Serveur)
+
 Voici une liste de liens pour commencer : 
 * [Je souhaite simplement utiliser le logiciel](https://github.com/Jean-Phillipe/LatexDragon/wiki/Comment-utiliser-le-logiciel)
 * [J'aimerai pouvoir tester le programme sur des exemples](https://github.com/Jean-Phillipe/LatexDragon/wiki/Exemples-de-r%C3%A8gles)
