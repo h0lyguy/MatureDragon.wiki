@@ -1,7 +1,7 @@
 # Requêtes coté Serveur 
 
 Le serveur et le client peuvent communiquer au moyen de requêtes. Ici nous allons les répertorier et indiquer leurs fonctionnement coté serveur. 
-Lorsqu'une des requête ne peut satisfaire la demande du client elle renvoi un message d'erreur sous la forme de l'objet JSON [suivant](www.lol.com).
+Lorsqu'une des requête ne peut satisfaire la demande du client elle renvoi un message d'erreur sous la forme de l'objet JSON [suivant](https://github.com/huacayacauh/LatexDragon/wiki/Objet-JSON-Info).
 
 ## Statut du serveur
 Cette requête est un simple ping qui lorsque le client l'émet le serveur lui répond en lui envoyant la chaine de charactères: "onligne".
@@ -12,13 +12,13 @@ Pour débuter une session le client va demander serveur et va devoir fournir plu
  * L'id de la session ?
  * L'id de la formule jouable choisie (voir la requête Liste des formules jouables).
  * Un booleen qui dis si oui ou non l'utilisateur veut jouer avec les règles créer durant les précédentes session.
-Grâce a toutes ces informations le serveur créer une session de jeu et renvoie l'id de celle-ci avec un l'objet JSON [suivant](www.lol.com).
+Grâce a toutes ces informations le serveur créer une session de jeu et renvoie l'id de celle-ci avec un l'objet JSON [suivant](https://github.com/huacayacauh/LatexDragon/wiki/Objet-JSON-Info).
 
 ## Fermeture d'une Session de jeu
-Pour fermer une session de jeu c'est à dire effacer toutes les données coté serveur. Pour cela le client n'a qu'à fournir l'id de la session qu'il veut fermer et le serveur lui renverras l'objet JSON [suivant](www.lol.com)
+Pour fermer une session de jeu c'est à dire effacer toutes les données coté serveur. Pour cela le client n'a qu'à fournir l'id de la session qu'il veut fermer et le serveur lui renverras l'objet JSON [suivant](https://github.com/huacayacauh/LatexDragon/wiki/Objet-JSON-Info)
 
 ## Reprise d'une session de jeu
-Il est possible de reprendre une session de jeu si le serveur possède encore les données la concernant. Si c'est un succés le serveur renvois le même [objet](www.lol.com) que la requête de début de session.
+Il est possible de reprendre une session de jeu si le serveur possède encore les données la concernant. Si c'est un succés le serveur renvois le même [objet](https://github.com/huacayacauh/LatexDragon/wiki/Objet-JSON-Info) que la requête de début de session.
 
 ## Etat du jeu
 Il y a quatre façon de demander au serveur l'état du jeu mais dans tout les cas on doit fournir l'id de la session de jeu : 
