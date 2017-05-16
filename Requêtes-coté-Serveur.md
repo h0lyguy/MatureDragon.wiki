@@ -36,7 +36,7 @@ Cette requête permet au client de demander au serveur d'appliquer une règle su
 La création d'une règle ce fait a partir de l'historique des transformations de la formule. Le client fournis l'id de la session de jeu ainsi que 2 indice. Les deux sont les indices de formule dans l'historique. La formule obtenue avec le premier indice corespond au model d'entrée de la règle et la deuxième formule au model de sortie de la règle.
 
 ## Liste des formules jouables
-A travers cette requête le client peut demander au serveur quelles sont les formules jouables (le mécanisme de lecture des formules jouables est décris [ici](www.lol.com)). Le serveur lui renvois l'objet JSON [suivant](www.lol.com) qui contient la liste des expression que l'utilisateur peut choisir pour commencer la session de jeu.
+A travers cette requête le client peut demander au serveur quelles sont les formules jouables (le mécanisme de lecture des formules jouables est décris [ici](www.lol.com)). Le serveur lui renvois l'objet JSON [suivant](https://github.com/huacayacauh/LatexDragon/wiki/Objet-JSON-de-Liste-d'expressions-jouables) qui contient la liste des expression que l'utilisateur peut choisir pour commencer la session de jeu.
 
 ## Liste des règles
-Le client peut demander au serveur toutes les règles en vigeur dans une session de jeu. Pour cela il devra fournir l'id de la session en question et le serveur lui répondra avec l'objet JSON [suivant](www.lol.com) contenant toutes les règles applicables sur la session de jeu.
+Le client peut demander au serveur toutes les règles en vigeur dans une session de jeu. Pour cela il devra fournir l'id de la session en question et le serveur lui répondra avec l'objet JSON [suivant](https://github.com/huacayacauh/LatexDragon/wiki/Objet-JSON-Liste-de-r%C3%A8gles) contenant toutes les règles applicables sur la session de jeu.
