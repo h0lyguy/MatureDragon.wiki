@@ -1,6 +1,7 @@
 # Requêtes coté Serveur 
 
-Le serveur et le client peuvent communiquer au moyen de requêtes. Ici nous allons les répertorier et indiquer leurs fonctionnement coté serveu.
+Le serveur et le client peuvent communiquer au moyen de requêtes. Ici nous allons les répertorier et indiquer leurs fonctionnement coté serveur. 
+Lorsqu'une des requête ne peut satisfaire la demande du client elle renvoi un message d'erreur sous la forme de l'objet JSON [suivant](www.lol.com).
 
 ## Statut du serveur
 Cette requête est un simple ping qui lorsque le client l'émet le serveur lui répond en lui envoyant la chaine de charactères: "onligne".
