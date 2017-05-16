@@ -26,7 +26,7 @@ Il y a quatre façon de demander au serveur l'état du jeu mais dans tout les ca
  * On peut demander la formule précédente dans l'historique des transformation de la formule.
  * On peut demander la formule suivante dans l'historique des transformation de la formule.
  * On peut demander la formule présente a un indice spécifique de l'historique des transformation de la formule.
-Après l'un de ces demande le serveur renvoi l'objet JSON [suivant](www.lol.com) qui contient la formule au format mathJax les règles applicables sur celles-ci et l'historique des transformation.
+Après l'un de ces demande le serveur renvoi l'objet JSON [suivant]https://github.com/huacayacauh/LatexDragon/wiki/Objet-JSON-de-l'%C3%A9tat-du-jeu) qui contient la formule au format mathJax les règles applicables sur celles-ci et l'historique des transformation.
 
 ## Application d'une règle
 Cette requête permet au client de demander au serveur d'appliquer une règle sur une expression de la formule courante. Le client doit spécifier l'id de la session de jeu, l'id de l'expression et l'id de la règle. Une fois les test usuels fait on demande au backend d'appliquer la règle sur l'expression et de l'intégrer a la formule courante.
