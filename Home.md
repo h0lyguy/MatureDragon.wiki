@@ -7,11 +7,11 @@
 * [Architecture du client](https://github.com/Jean-Phillipe/LatexDragon/wiki/Architecture-du-client)
 * [Architecture du serveur](https://github.com/Jean-Phillipe/LatexDragon/wiki/Architecture-du-serveur)
 * [Architecture client/serveur](https://github.com/Jean-Phillipe/LatexDragon/wiki/Architecture-client-serveur)
+* [Requêtes coté serveur](https://github.com/huacayacauh/LatexDragon/wiki/Requ%C3%AAtes-cot%C3%A9-Serveur)
 * [Bugs connu](https://github.com/Jean-Phillipe/LatexDragon/wiki/Bugs-connu)
 * [Améliorations du projet](https://github.com/Jean-Phillipe/LatexDragon/wiki/Am%C3%A9liorations-du-projet)
 * [Nous contacter](https://github.com/Jean-Phillipe/LatexDragon/wiki/Contact)
 
-[Requêtes coté serveur](https://github.com/huacayacauh/LatexDragon/wiki/Requ%C3%AAtes-cot%C3%A9-Serveur)
 
 Voici une liste de liens pour commencer : 
 * [Je souhaite simplement utiliser le logiciel](https://github.com/Jean-Phillipe/LatexDragon/wiki/Comment-utiliser-le-logiciel)
