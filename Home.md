@@ -9,7 +9,6 @@
 * [Backend]
 * [Branche TOM]
 * [A faire/Evolution de l'application]
-* [Architecture du client](https://github.com/Jean-Phillipe/LatexDragon/wiki/Architecture-du-client)
 * [Architecture du serveur](https://github.com/Jean-Phillipe/LatexDragon/wiki/Architecture-du-serveur)
 * [Architecture client/serveur](https://github.com/Jean-Phillipe/LatexDragon/wiki/Architecture-client-serveur)
 * [Requêtes coté serveur](https://github.com/huacayacauh/LatexDragon/wiki/Requ%C3%AAtes-cot%C3%A9-Serveur)
