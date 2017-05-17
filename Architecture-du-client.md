@@ -1,5 +1,8 @@
 # Architecture du client
 
+### Architecture d'électron
+
+
 ### Fonctionnement général
 
 Le client utilisant electron est divisé en 2 processus, le processus main et le/les processus renderer (chaque fenêtre est un processus renderer différent).
