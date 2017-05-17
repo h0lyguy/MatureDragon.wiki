@@ -1,7 +1,7 @@
 # Architecture du client
 
 ### Architecture d'électron
-Le client utilise le framework electron
+Le client utilise le framework [electron](https://electron.atom.io). Electron étant basé sur chromium utilise une architecture similaire, càd que l'application est contrôlée par un processus principal et que chacune des fenêtre de l'application est son propre processus. Ci-dessous est un schéma qui explique de façon basique l'architecture d'electron, pour plus d'information sur le fonctionnement d'electron et les fonctionnalité des processus référez-vous à la [documentation d'electron](https://electron.atom.io/docs/)
 
 
 ### Fonctionnement général
