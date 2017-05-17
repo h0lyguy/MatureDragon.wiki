@@ -1,6 +1,7 @@
 # Architecture du client
 
 ### Architecture d'électron
+Le client utilise le framework electron
 
 
 ### Fonctionnement général
