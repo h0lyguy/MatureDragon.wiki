@@ -29,12 +29,14 @@ A l'heure actuel l'application dispose de 6 "onglets":
 
 ### L'objet Application
 
-L'objet application s'occupe de gérer le bon fonctionnement de l'application, c'est en quelque sorte le noyau de l’application. Il s'occupe de gérer l'état des onglets, charger les onglets, appliquer les script nécessaire au bon fonctionnement de l'onglet. Application s'occupe aussi de la communication avec le processus principal pour l'ouverture de nouvelles fenêtres (principalement la fenêtre DOC).
+L'objet application s'occupe de gérer le bon fonctionnement de l'application, c'est en quelque sorte le noyau de l’application. Il s'occupe de gérer l'état des onglets, charger les onglets, et contient des fonctions permettant d'afficher des notifications ou des popup et contient les paramètres et parties en cours de l'application. L'objet Application dispose d'une seul instance qui est créer lors de l'export du module application, de cette façon n'importe quelle script chargeant le module application dispose de la même instance d'Application.
 
 ### L'objet Request
 
 L'objet Request est indispensable au fonctionnement de l'application, cet objet est un wraper de la fonction `$.ajax()` de jQuery qui est elle même un wraper de l'objet `XMLHttpRequest`. Cet objet permet l'envoie de requêtes asynchrone et est utiliser pour communiquer avec le serveur, mais aussi pour charger les onglets (On peut aussi utiliser le module 'fs' pour ce cas là).
 
-Toutes les requêtes sont défini dans le fichier EnumHelper.js sous la forme d'un tableau global permettant la création de requêtes rapidement avec la fonction `Request.buildRequest()`.
+Toutes les requêtes sont défini dans le fichier EnumHelper.js permettant la création de requêtes rapidement avec la fonction `Request.buildRequest()`.
 
-**PS:** Pour plus d'information sur le fonctionnement des scripts se référer à la documentation.
+### Module EnumHelper
+
+Le module EnumHelper est un tableau contenant des informations nécessaire au fonctionnement de l'application. Il contient la liste de toutes les requêtes défini par leur nom et contient aussi la liste des handlers pour les onglets.
