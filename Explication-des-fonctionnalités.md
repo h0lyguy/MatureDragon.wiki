@@ -24,7 +24,7 @@ Le module `synchronize` va lire le fichier `config/gamestate.json` puis pour cha
 
 Une fois que le processus principal à reçu l'évènement `synchronization-done` il va envoyer un évènement `synchronization-done` à la fenêtre principal qui va ré-initialiser l'objet `GameState` de `Application`.
 
-
+![syncrhonisation](https://drive.google.com/uc?export=view&id=)
 
 ### Settings
 Le module/class `Settings` gère les paramètres de l'application, les paramètres peuvent être changer dans "l'onglet" 'SETTINGS'
