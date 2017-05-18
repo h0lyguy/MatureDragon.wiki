@@ -50,5 +50,8 @@ La taille du tooltip est calculer dynamiquement en fonction de la taille de l'é
 Une dernière chose à savoir c'est que la formule est sous forme d'arbre, et en javascript/html lorsqu'un évènement est déclencher il remonte comme une bulle dans l'arbre de la page et dans le cas de notre tooltip c'est gênant, par exemple si on a la formule `a + b` passer la souris sur `a` va déclencher l'évènement sur `a` et ainsi afficher le tooltip des règles applicable sur `a`, sauf que l'évènement va remonter et être déclencher sur le `+` qui est parent de `a` et ainsi nous affiche les règles applicable sur `+` et non sur `a`. Pour empêcher ce problème la solution est assez simple il suffit d'appeler la fonction `event.stopPropagation()`.
 
 ### ServerStatus
+Le module `serverStatus` (serverStatus.js) consiste d'un module qui ping en permanence le serveur pour savoir si il est en ligne, lorsque le statut du serveur change un évènement `server-status` est envoyé au processus principal qui à son tour envoie un évènement `server-status` à la fenêtre principal qui met à jour une variable contenu dans `Application`, le statut du serveur est sous la forme d'un booléen false = hors ligne, true = en ligne.
+Si le statut du serveur passe de hors ligne à en ligne une synchronisation est automatiquement effectué.
+Cette fonctionnalité est assez simple mais peut ce révéler très utile.
 
 ### Background process
