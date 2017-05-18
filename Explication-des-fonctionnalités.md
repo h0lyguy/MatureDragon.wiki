@@ -10,7 +10,8 @@ L'objet `Application` contient un objet `GameState` représentant toutes les par
 
 ### Synchronisation
 Les parties étant stocké à la fois sur le client et sur le serveur, on a besoin d'un système pour synchroniser les 2.
-Le système de synchronisation est gérer par le module `synchronize` (synchronize.js), l'application créer une tache de fond qui s'occupe de gérer la synchronisation, pendant cette synchronisation l'objet `GameState` de `Application` vaux `null`
+Le système de synchronisation est gérer par le module `synchronize` (synchronize.js), l'application va sauvegarder les l'objet GameState dans le fichier `config/gamestate.json` puis créer une tache de fond qui s'occupe de gérer la synchronisation, pendant cette synchronisation l'objet `GameState` de `Application` vaux `null`.
+Le module `synchronize` va lire le fichier `config/gamestate.json` puis pour chaque partie trouver dans le fichier, va envoyé une requête au serveur lui demandant si cette partie existe bien, si le serveur répond positivement, la partie est sauvegarder sinon elle est supprimer, une fois les requêtes fini le module va sauvegarder les partie synchronisé dans le fichier `config/gamestate.json` et envoyer un événement `synchronization-done` au processus principal pour signaler que la synchronisation est fini
 
 ### Settings
 
