@@ -10,6 +10,4 @@ Le client reçoit donc la réponse du serveur, la réponse est traité par la fo
 
 PS: ces fonctions n’existent pas c'est juste un exemple pour illustrer comment fonctionne la communication entre le client et le serveur.
 
-![JSON](https://drive.google.com/uc?export=view&id=0BwI3BqLCkW55ZUYyOTZvOTlwWDA)
-
 ![Communication](https://drive.google.com/uc?export=view&id=0BwI3BqLCkW55ZDI1UnhWWGphNDg)
