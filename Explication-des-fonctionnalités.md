@@ -10,7 +10,7 @@ L'objet `Application` contient un objet `GameState` représentant toutes les par
 
 ### Synchronisation
 Les parties étant stocké à la fois sur le client et sur le serveur, on a besoin d'un système pour synchroniser les 2.
-Le système de synchronisation est gérer par le module `synchronize` (synchronize.js), l'application créer une tache de fond qui s'occupe de gérer la synchronisation 
+Le système de synchronisation est gérer par le module `synchronize` (synchronize.js), l'application créer une tache de fond qui s'occupe de gérer la synchronisation, pendant cette synchronisation l'objet `GameState` de `Application` vaux `null`
 
 ### Settings
 
