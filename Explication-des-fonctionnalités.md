@@ -24,7 +24,7 @@ Le module `synchronize` va lire le fichier `config/gamestate.json` puis pour cha
 
 Une fois que le processus principal à reçu l'évènement `synchronization-done` il va envoyer un évènement `synchronization-done` à la fenêtre principal qui va ré-initialiser l'objet `GameState` de `Application`.
 
-![syncrhonisation](https://drive.google.com/uc?export=view&id=)
+![syncrhonisation](https://drive.google.com/uc?export=view&id=0BwI3BqLCkW55TkRTc3VnazQ2eUE)
 
 ### Tooltip
 Le tooltip du jeu permet à l'utilisateur de visualiser les règles applicable au nœud de la formule sur lequel la souris est positionné et aussi d'appliquer une de ces règles à la formule.
@@ -42,9 +42,12 @@ L'évènement `mouseover` est déclencher lorsque le pointeur de la souris entre
 
 L'évènement `mouseleave` est déclencher lorsque le pointeur de la souris sors dans un élément. Pour le tooltip lorsque cet évènement est déclencher le tooltip est cacher.
 
-L'évènement `mousemove` est déclencher lorsque le pointeur de la souris entre dans un élément ou l'un de ces fils. Pour le tooltip lorsque cet évènement est déclencher le tooltip est afficher et ça position mis à jour.
+L'évènement `mousemove` est déclencher lorsque le pointeur de la souris bouge lorsqu'il est au dessus d'un élément. Pour le tooltip lorsque cet évènement est déclencher la position et la taille du tooltip sont mises à jour.
 
-Le tooltip utilise les données contenu dans l'objet JSON d'état de jeu pour construire le contenu du tooltip/
+Le tooltip utilise les données contenu dans l'objet JSON d'état de jeu pour construire le contenu du tooltip.
+La taille du tooltip est calculer dynamiquement en fonction de la taille de l'écran et de l'espace disponible, ce référer à la documentation du code source pour plus d'information sur le calcul.
+
+Une dernière chose à savoir c'est que la formule est sous forme d'arbre, et en javascript/html lorsqu'un évènement est déclencher il remonte comme une bulle dans l'arbre de la page et dans le cas de notre tooltip c'est gênant, par exemple si on a la formule a + b passer la souris sur a va déclencher l'évènement sur a et ainsi afficher le tooltip des règles applicable sur a, sauf que l'évènement va remonter et être déclencher sur le + qui est parent de a et ainsi nous affiche les règles applicable sur + et non sur a. 
 
 ### ServerStatus
 
