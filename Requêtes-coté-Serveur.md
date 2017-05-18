@@ -1,7 +1,7 @@
 # Requêtes coté Serveur 
 
 Le serveur et le client peuvent communiquer au moyen de requêtes. Ici nous allons les répertorier et indiquer leurs fonctionnement coté serveur. 
-Lorsqu'une des requête ne peut satisfaire la demande du client elle renvoi un message d'erreur sous la forme de l'objet JSON [suivant](https://github.com/huacayacauh/LatexDragon/wiki/Objet-JSON-Info).
+Lorsqu'une des requête ne peut satisfaire la demande du client elle renvoi un message d'erreur sous la forme de l'objet JSON [suivant](https://github.com/huacayacauh/LatexDragon/wiki/Objets-JSON#objet-json-info).
 
 ## Statut du serveur
 Cette requête est un simple ping qui lorsque le client l'émet le serveur lui répond en lui envoyant la chaine de charactères: "onligne".
@@ -12,13 +12,13 @@ Pour débuter une session le client va demander serveur et va devoir fournir plu
  * L'id de la session ?
  * L'id de la formule jouable choisie (voir la requête Liste des formules jouables).
  * Un booleen qui dis si oui ou non l'utilisateur veut jouer avec les règles créer durant les précédentes session.
-Grâce a toutes ces informations le serveur créer une session de jeu et renvoie l'id de celle-ci avec un l'objet JSON [suivant](https://github.com/huacayacauh/LatexDragon/wiki/Objet-JSON-Info).
+Grâce a toutes ces informations le serveur créer une session de jeu et renvoie l'id de celle-ci avec un l'objet JSON [suivant](https://github.com/huacayacauh/LatexDragon/wiki/Objets-JSON#objet-json-info).
 
 ## Fermeture d'une Session de jeu
-Pour fermer une session de jeu c'est à dire effacer toutes les données coté serveur. Pour cela le client n'a qu'à fournir l'id de la session qu'il veut fermer et le serveur lui renverras l'objet JSON [suivant](https://github.com/huacayacauh/LatexDragon/wiki/Objet-JSON-Info)
+Pour fermer une session de jeu c'est à dire effacer toutes les données coté serveur. Pour cela le client n'a qu'à fournir l'id de la session qu'il veut fermer et le serveur lui renverras l'objet JSON [suivant](https://github.com/huacayacauh/LatexDragon/wiki/Objets-JSON#objet-json-info)
 
 ## Reprise d'une session de jeu
-Il est possible de reprendre une session de jeu si le serveur possède encore les données la concernant. Si c'est un succés le serveur renvois le même [objet](https://github.com/huacayacauh/LatexDragon/wiki/Objet-JSON-Info) que la requête de début de session.
+Il est possible de reprendre une session de jeu si le serveur possède encore les données la concernant. Si c'est un succés le serveur renvois le même [objet](https://github.com/huacayacauh/LatexDragon/wiki/Objets-JSON#objet-json-info) que la requête de début de session.
 
 ## Etat du jeu
 Il y a quatre façon de demander au serveur l'état du jeu mais dans tout les cas on doit fournir l'id de la session de jeu : 
@@ -26,7 +26,7 @@ Il y a quatre façon de demander au serveur l'état du jeu mais dans tout les ca
  * On peut demander la formule précédente dans l'historique des transformation de la formule.
  * On peut demander la formule suivante dans l'historique des transformation de la formule.
  * On peut demander la formule présente a un indice spécifique de l'historique des transformation de la formule.
-Après l'un de ces demande le serveur renvoi l'objet JSON [suivant](https://github.com/huacayacauh/LatexDragon/wiki/Objet-JSON-de-l'%C3%A9tat-du-jeu) qui contient la formule au format mathJax les règles applicables sur celles-ci et l'historique des transformation.
+Après l'un de ces demande le serveur renvoi l'objet JSON [suivant](https://github.com/huacayacauh/LatexDragon/wiki/Objets-JSON#objet-de-l%C3%A9tat-du-jeu) qui contient la formule au format mathJax les règles applicables sur celles-ci et l'historique des transformation.
 
 ## Application d'une règle
 Cette requête permet au client de demander au serveur d'appliquer une règle sur une expression de la formule courante. Le client doit spécifier l'id de la session de jeu, l'id de l'expression et l'id de la règle. Une fois les test usuels fait on demande au backend d'appliquer la règle sur l'expression et de l'intégrer a la formule courante.
@@ -36,7 +36,7 @@ Cette requête permet au client de demander au serveur d'appliquer une règle su
 La création d'une règle ce fait a partir de l'historique des transformations de la formule. Le client fournis l'id de la session de jeu ainsi que 2 indice. Les deux sont les indices de formule dans l'historique. La formule obtenue avec le premier indice corespond au model d'entrée de la règle et la deuxième formule au model de sortie de la règle.
 
 ## Liste des formules jouables
-A travers cette requête le client peut demander au serveur quelles sont les formules jouables (le mécanisme de lecture des formules jouables est décris [ici](www.lol.com)). Le serveur lui renvois l'objet JSON [suivant](https://github.com/huacayacauh/LatexDragon/wiki/Objet-JSON-de-Liste-d'expressions-jouables) qui contient la liste des expression que l'utilisateur peut choisir pour commencer la session de jeu.
+A travers cette requête le client peut demander au serveur quelles sont les formules jouables (le mécanisme de lecture des formules jouables est décris [ici](www.lol.com)). Le serveur lui renvois l'objet JSON [suivant](https://github.com/huacayacauh/LatexDragon/wiki/Objets-JSON#objet-de-liste-dexpressions-jouables) qui contient la liste des expression que l'utilisateur peut choisir pour commencer la session de jeu.
 
 ## Liste des règles
-Le client peut demander au serveur toutes les règles en vigeur dans une session de jeu. Pour cela il devra fournir l'id de la session en question et le serveur lui répondra avec l'objet JSON [suivant](https://github.com/huacayacauh/LatexDragon/wiki/Objet-JSON-Liste-de-r%C3%A8gles) contenant toutes les règles applicables sur la session de jeu.
+Le client peut demander au serveur toutes les règles en vigeur dans une session de jeu. Pour cela il devra fournir l'id de la session en question et le serveur lui répondra avec l'objet JSON [suivant](https://github.com/huacayacauh/LatexDragon/wiki/Objets-JSON#objet-json-liste-de-r%C3%A8gles) contenant toutes les règles applicables sur la session de jeu.
