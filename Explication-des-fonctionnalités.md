@@ -52,6 +52,13 @@ Une dernière chose à savoir c'est que la formule est sous forme d'arbre, et en
 ### ServerStatus
 Le module `serverStatus` (serverStatus.js) consiste d'un module qui ping en permanence le serveur pour savoir si il est en ligne, lorsque le statut du serveur change un évènement `server-status` est envoyé au processus principal qui à son tour envoie un évènement `server-status` à la fenêtre principal qui met à jour une variable contenu dans `Application`, le statut du serveur est sous la forme d'un booléen false = hors ligne, true = en ligne.
 Si le statut du serveur passe de hors ligne à en ligne une synchronisation est automatiquement effectué.
-Cette fonctionnalité est assez simple mais peut ce révéler très utile.
+Cette fonctionnalité est assez simple mais peut ce révéler très utile pour éviter d'envoyer des requêtes à un serveur hors ligne par exemple.
 
 ### Background process
+Le processus principal (main.js) permet la création de taches de fond qui exécute du code javascript. Ces taches de fond sont tout simplement des fenêtre qui ne sont pas afficher vu que chaque fenêtre est sont propre processus, ces fenêtres sont stocké dans un tableau et sont créer grâce à la fonction `createNewBackgroundProcess` qui prend en argument une chaîne de caractère correspondant à du code javascript que la fenêtre créer va exécuter.
+
+Ces taches de fond sont fermer automatiquement lorsque la fenêtre principal de l'application est fermé.
+
+Un processus renderer peut demander la création d'une nouvelle tache de fond avec l'évènement `new-background-process` qui prend en paramètre le code javascript à exécuter.
+
+A l'heure actuelle seul les modules `serverStatus` et `synchronize` sont utiliser dans des tâches de fond.
