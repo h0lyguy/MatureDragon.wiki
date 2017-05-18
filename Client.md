@@ -9,4 +9,4 @@ Le client utilise le framework [electron](https://electron.atom.io) permettant d
 * [Architecture du client](https://github.com/huacayacauh/LatexDragon/wiki/Architecture-du-client)
 * [Architecture client/serveur](https://github.com/huacayacauh/LatexDragon/wiki/Architecture-client-serveur)
 * [Explication des fonctionnalités](https://github.com/huacayacauh/LatexDragon/wiki/Explication-des-fonctionnalités)
-* Continuer le développement, par où commencer ?
+* [Continuer le développement, par où commencer ?](https://github.com/huacayacauh/LatexDragon/wiki/Développement-du-client)
