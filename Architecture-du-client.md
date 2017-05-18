@@ -33,7 +33,7 @@ L'objet application s'occupe de gérer le bon fonctionnement de l'application, c
 
 ### L'objet Request
 
-L'objet Request est indispensable au fonctionnement de l'application, cet objet est un wraper de la fonction `$.ajax()` de jQuery qui est elle même un wraper de l'objet `XMLHttpRequest`. Cet objet permet l'envoie de requêtes asynchrone et est utiliser pour communiquer avec le serveur, mais aussi pour charger les onglets (On peut aussi utiliser le module 'fs' pour ce cas là).
+L'objet Request est indispensable au fonctionnement de l'application, cet objet est un wraper de la fonction `$.ajax()` de jQuery qui est elle même un wrapper de l'objet `XMLHttpRequest`. Cet objet permet l'envoie de requêtes asynchrone et est utiliser pour communiquer avec le serveur, mais aussi pour charger les onglets (On peut aussi utiliser le module 'fs' pour ce cas là).
 
 Toutes les requêtes sont défini dans le fichier EnumHelper.js permettant la création de requêtes rapidement avec la fonction `Request.buildRequest()`.
 
