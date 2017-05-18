@@ -26,10 +26,25 @@ Une fois que le processus principal à reçu l'évènement `synchronization-done
 
 ![syncrhonisation](https://drive.google.com/uc?export=view&id=)
 
-### Settings
-Le module/class `Settings` gère les paramètres de l'application, les paramètres peuvent être changer dans "l'onglet" 'SETTINGS'
-
 ### Tooltip
+Le tooltip du jeu permet à l'utilisateur de visualiser les règles applicable au nœud de la formule sur lequel la souris est positionné et aussi d'appliquer une de ces règles à la formule.
+
+Le tooltip peut être désactiver dans les paramètres et apparaitra seulement lorsque l'utilisateur clique droit sur un nœud de la formule.
+
+Le tooltip marche de la façon suivante: la formule principal sur laquelle l'utilisateur interagis utilise une syntaxe LaTeX spécial qui permet lorsque MathJax converti la chaîne de caractère en LaTex d'attribuer des id aux différent nœuds de la formule. Ces ids nous permettent ainsi de différencier les nœuds.
+
+Le tooltip est gérer par le module `mouseEventHandler` (mouseEventHandler.js) et utilise les évènements javascript `contextmenu`, `mouseover`, `mouseleave` et `mousemove` sur lequel sont bind les fonctions contenu dans le module `mouseEventHandler` (si le tooltip est désactiver dans les options seulement l'évènement `contextmenu` est utiliser).
+
+L'évènement `contextmenu` est déclencher lorsque l'utilisateur clique droit sur un des nœuds de la formule, a ce moment là le tooltip apparait à l'écran et garde sa positon même lorsque l'utilisateur bouge la souris pour que l'utilisateur soit capable de cliquer sur les règles pour les appliquer, pour ce faire on désactive les events handlers mis en place plus tôt
+pour les évènements `mouseover`, `mouseleave` et `mousemove`, lorsque l'utilisateur clique droit ou gauche ailleurs dans la fenêtre le tooltip est caché est les events handlers sont remis en place.
+
+L'évènement `mouseover` est déclencher lorsque le pointeur de la souris entre dans un élément ou l'un de ces fils. Pour le tooltip lorsque cet évènement est déclencher le tooltip est afficher et ça position mis à jour.
+
+L'évènement `mouseleave` est déclencher lorsque le pointeur de la souris sors dans un élément. Pour le tooltip lorsque cet évènement est déclencher le tooltip est cacher.
+
+L'évènement `mousemove` est déclencher lorsque le pointeur de la souris entre dans un élément ou l'un de ces fils. Pour le tooltip lorsque cet évènement est déclencher le tooltip est afficher et ça position mis à jour.
+
+Le tooltip utilise les données contenu dans l'objet JSON d'état de jeu pour construire le contenu du tooltip/
 
 ### ServerStatus
 
