@@ -7,7 +7,7 @@ Le client utilise le framework [electron](https://electron.atom.io). Electron é
 
 ### Fonctionnement général
 
-Le client utilisant electron est en plusieurs proceessus, le processus main est gérer par le fichier main.js (défini dans package.json), ce processus est responsable de créer les fenêtres de l'application et aussi de communiquer avec les autres processus utilisant ipc, il contient donc quelques fonction pour créer des fenêtres et principalement des event listener.
+Le client utilisant electron est divisé en plusieurs processus, le processus main est gérer par le fichier main.js (défini dans package.json), ce processus est responsable de créer les fenêtres de l'application et aussi de communiquer avec les autres processus utilisant ipc, il contient donc quelques fonction pour créer des fenêtres et principalement des event listener.
 
 
 La fenêtre principal de l'application est est gérer par index.html qui contient le squelette de la page càd le menu, les boutons de contrôle de l'application et d'autres éléments gadget. Le contenu de la page est contenu dans les fichier html du dossier /html.
