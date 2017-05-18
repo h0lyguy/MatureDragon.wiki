@@ -9,7 +9,6 @@ Cette requête est un simple ping qui lorsque le client l'émet le serveur lui r
 ## Début d'une session de jeu
 Pour débuter une session le client va demander serveur et va devoir fournir plusieur informations comme :
  * Le mode jeu souhaité (Dans le but d'un développement futur car il est inutilisé ici).
- * L'id de la session ?
  * L'id de la formule jouable choisie (voir la requête Liste des formules jouables).
  * Un booleen qui dis si oui ou non l'utilisateur veut jouer avec les règles créer durant les précédentes session.
 Grâce à toutes ces informations le serveur créer une session de jeu et renvoie l'id de celle-ci avec un l'objet JSON [suivant](https://github.com/huacayacauh/LatexDragon/wiki/Objets-JSON#objet-json-info).
