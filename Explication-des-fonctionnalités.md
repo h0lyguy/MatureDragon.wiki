@@ -13,7 +13,7 @@ Ces parties sont stocker dans le fichier `config/gamestate.json`.
 
 L'objet `Application` contient un objet `GameState` représentant toutes les parties en cours de l'application. Lors du démarrage de l'application cet objet vaut `null` et l'application lance une synchronisation, seulement à la fin de cette synchronisation l'objet `GameState` est initialisé.
 
-L'objet `GameState` est initialisé par la fonction `initGameState()` qui va créer un nouvelle objet GameState et lire le fichier `config/gamestate.json` pour remplir le tableau de parties.
+L'objet `GameState` est initialisé par la fonction `initGameState()` qui va créer un nouvelle objet `GameState` et lire le fichier `config/gamestate.json` pour remplir le tableau de parties.
 
 ### Synchronisation
 Les parties étant stocké à la fois sur le client et sur le serveur, on a besoin d'un système pour synchroniser les 2.
