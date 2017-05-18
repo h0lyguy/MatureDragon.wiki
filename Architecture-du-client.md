@@ -7,6 +7,16 @@ Le client utilise le framework [electron](https://electron.atom.io). Electron é
 
 ### Fonctionnement général
 
+Le client utilisant electron est en plusieurs proceessus, le processus main est gérer par le fichier main.js (défini dans package.json), ce processus est responsable de créer les fenêtres de l'application et aussi de communiquer avec les autres processus utilisant ipc, il contient donc quelques fonction pour créer des fenêtres et principalement des event listener.
+
+
+La fenêtre principal de l'application est est gérer par index.html qui contient le squelette de la page càd le menu, les boutons de contrôle de l'application et d'autres éléments gadget. Le contenu de la page est contenu dans les fichier html du dossier /html.
+
+
+L'Application marche utilisant un système "d'onglets", chaque onglet est composé d'un fichier html présent dans le dossier /html et éventuellement d'un fichier js dans /js/handlers qui est sous la forme d'un module CommonJS contenant toutes les fonctions qui gère les fonctionnalités de la page.
+Ces onglets/pages sont chargé grâce à la fonction application.requestHtml() qui envoie une requête pour récupérer le fichier html.
+Une fois la requête complète la fonction application.loadHtml() append le fichier html à l’élément <div class=”main”> du fichier index.html et appelle la fonction responsable d'initialiser le handler du fichier html pour mettre en place tous les events handlers. Le handler n'est pas obligatoire, un onglet peut ne pas avoir d'handler.
+
 Le client utilisant electron est divisé en 2 processus, le processus main et le/les processus renderer (chaque fenêtre est un processus renderer différent).
 Le processus main et gérer par main.js il est principalement responsable de créer les fenêtre de l'application.
 Les processus renderer sont quand a eux responsable du fonctionnement de l'application.
