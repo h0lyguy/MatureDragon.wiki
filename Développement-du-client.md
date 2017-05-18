@@ -22,4 +22,15 @@ Le plus souvent une fonctionnalité du client est lier à un bouton ou un évèn
 Ajouter une fonctionnalité à un onglet existant est assez simple, vous pouvez rajouter votre fonction dans le module correspondant à l'onglet et ensuite par exemple rajouter un bouton dans le fichier html qui appelle votre fonction ou utiliser la méthode init des modules handler pour ajouter votre fonction à un évènement.
 
 ### Création "d'onglets"
-Si vous souhaiter créer votre propre
+Si vous souhaiter créer un nouvelle onglet il faut savoir quelques choses.
+
+Le fichier html de votre onglet doit ce trouver dans le dossier html. Ce fichier sera append à l'élément `<div class="main">` du fichier index.html.
+
+Lorsque vous avez créer votre fichier html il faut rajouter une requête dans le module `EnumHelper` pour charger votre fichier html. Pour ce faire aller dans le fichier `EnumHelper.js` et rajouter votre requête dans l'objet `EnumHelper.REQUESTS` vous pouvez copier coller un requête déjà existante et changer le nom de la requête et le nom du fichier html charger.
+
+Maintenant que votre requête est créer vous pouvez charger votre onglet en utilisant la fonction `requestHtml('NOM_DE_LA_REQUETE')` du module `Application`.
+
+Pour le moment votre onglet n'a pas d'handler pour en ajouter un créer un script dans `js/handler/monongletHandler.js`
+ce script doit obligatoirement disposer d'une méthode `init()` qui est appeler par le module `Application` à chaque fois qu'un onglet qui possède un handler est charger, la méthode `unload()` est appeler à chaque fois qu'un nouvel onglet est charger pour décharger le module précédent, contrairement à `init()` cette fonction est facultative.
+
+Une fois votre handler créer il faut lui aussi l'ajouter au module `EnumHelper` pour qu'il soit charger automatiquement, comme pour votre requête aller dans le fichier `EnumHelper.js` et rajouter votre handler dans l'objet `EnumHelper.TABS`.
