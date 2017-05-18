@@ -47,7 +47,7 @@ L'évènement `mousemove` est déclencher lorsque le pointeur de la souris bouge
 Le tooltip utilise les données contenu dans l'objet JSON d'état de jeu pour construire le contenu du tooltip.
 La taille du tooltip est calculer dynamiquement en fonction de la taille de l'écran et de l'espace disponible, ce référer à la documentation du code source pour plus d'information sur le calcul.
 
-Une dernière chose à savoir c'est que la formule est sous forme d'arbre, et en javascript/html lorsqu'un évènement est déclencher il remonte comme une bulle dans l'arbre de la page et dans le cas de notre tooltip c'est gênant, par exemple si on a la formule a + b passer la souris sur a va déclencher l'évènement sur a et ainsi afficher le tooltip des règles applicable sur a, sauf que l'évènement va remonter et être déclencher sur le + qui est parent de a et ainsi nous affiche les règles applicable sur + et non sur a. 
+Une dernière chose à savoir c'est que la formule est sous forme d'arbre, et en javascript/html lorsqu'un évènement est déclencher il remonte comme une bulle dans l'arbre de la page et dans le cas de notre tooltip c'est gênant, par exemple si on a la formule `a + b` passer la souris sur `a` va déclencher l'évènement sur `a` et ainsi afficher le tooltip des règles applicable sur `a`, sauf que l'évènement va remonter et être déclencher sur le `+` qui est parent de `a` et ainsi nous affiche les règles applicable sur `+` et non sur `a`. Pour empêcher ce problème la solution est assez simple il suffit d'appeler la fonction `event.stopPropagation()`.
 
 ### ServerStatus
 
