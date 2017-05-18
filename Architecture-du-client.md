@@ -15,9 +15,17 @@ La fenêtre principal de l'application est est gérer par index.html qui contien
 
 L'Application marche utilisant un système "d'onglets", chaque onglet est composé d'un fichier html présent dans le dossier /html et éventuellement d'un fichier js dans /js/handlers qui est sous la forme d'un module CommonJS contenant toutes les fonctions qui gère les fonctionnalités de la page.
 Ces onglets/pages sont chargé grâce à la fonction application.requestHtml() qui envoie une requête pour récupérer le fichier html.
-Une fois la requête complète la fonction application.loadHtml() append le fichier html à l’élément `<div class=”main”>` du fichier index.html et appelle la fonction responsable d'initialiser le handler du fichier html pour mettre en place tous les events handlers. Le handler n'est pas obligatoire, un onglet peut ne pas avoir d'handler.
+Une fois la requête complète la fonction application.loadHtml() append le fichier html à l’élément `<div class=”main”>` du fichier index.html et appelle la fonction responsable d'initialiser le handler du fichier html pour mettre en place tous les events handlers. L'handler n'est pas obligatoire, un onglet peut ne pas avoir d'handler.
 
 ![onglets](https://drive.google.com/uc?export=view&id=)
+
+A l'heure actuel l'application dispose de 6 "onglets":
+* L'onglet 'HOME' est la page d'accueil de l'application et est l'onglet charger au démarrage de l'app.
+* L'onglet 'HELP' est la page d'aide, cette page explique le fonctionnement de l'application.
+* L'onglet 'SETTINGS' est la page qui permet de changer les différents paramètres de l'application.
+* L'onglet 'GAME' est la page de jeu de l'application, c'est dans cette onglet que ce déroule une ou plusieurs parties.
+* L'onglet 'GAMEMODE' permet de sélectionner le type de partie que l'on veut lors de la création d'une partie.
+* L'onglet 'GAMERULESET' permet de sélectionner le type de règles de la partie et la formule avec laquelle on souhaite jouer.
 
 > Le client utilisant electron est divisé en 2 processus, le processus main et le/les processus renderer (chaque fenêtre est un processus renderer différent).
 > Le processus main et gérer par main.js il est principalement responsable de créer les fenêtre de l'application.
