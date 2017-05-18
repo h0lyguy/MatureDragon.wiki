@@ -10,4 +10,8 @@ Le client reçoit donc la réponse du serveur, la réponse est traité par la fo
 
 PS: ces fonctions n’existent pas c'est juste un exemple pour illustrer comment fonctionne la communication entre le client et le serveur.
 
+Exemple de communication client/serveur pour la création d'une partie :
+
 ![Communication](https://drive.google.com/uc?export=view&id=0BwI3BqLCkW55ZDI1UnhWWGphNDg)
+
+Pour plus d'information sur les objets JSON consulter la page consacrer aux [objets JSON](https://github.com/huacayacauh/LatexDragon/wiki/Objets-JSON)
