@@ -61,4 +61,4 @@ Ces taches de fond sont fermer automatiquement lorsque la fenêtre principal de 
 
 Un processus renderer peut demander la création d'une nouvelle tache de fond avec l'évènement `new-background-process` qui prend en paramètre le code javascript à exécuter.
 
-A l'heure actuelle seul les modules `serverStatus` et `synchronize` sont utiliser dans des tâches de fond.
+A l'heure actuelle seul les modules `serverStatus` et `synchronize` sont utiliser en tant que tâches de fond.
