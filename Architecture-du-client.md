@@ -17,7 +17,7 @@ L'Application marche utilisant un système "d'onglets", chaque onglet est compos
 Ces onglets/pages sont chargé grâce à la fonction application.requestHtml() qui envoie une requête pour récupérer le fichier html.
 Une fois la requête complète la fonction application.loadHtml() append le fichier html à l’élément `<div class=”main”>` du fichier index.html et appelle la fonction responsable d'initialiser le handler du fichier html pour mettre en place tous les events handlers. L'handler n'est pas obligatoire, un onglet peut ne pas avoir d'handler.
 
-![onglets](https://drive.google.com/uc?export=view&id=)
+![onglets](https://drive.google.com/uc?export=view&id=0BwI3BqLCkW55dDkwS3Fxdm5RTVE)
 
 A l'heure actuel l'application dispose de 6 "onglets":
 * L'onglet 'HOME' est la page d'accueil de l'application et est l'onglet charger au démarrage de l'app.
