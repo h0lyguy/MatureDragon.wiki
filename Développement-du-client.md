@@ -19,8 +19,7 @@ Pour plus d'informations sur ce que fait tel ou tel fichier la documentation du 
 Le plus souvent une fonctionnalité du client est lier à un bouton ou un évènement (click, ipc..), si vous souhaitez modifié une fonctionnalité déjà existante il vous faut trouver la fonction qui est responsable de la fonctionnalité, pour ça si c'est un bouton vous pouvez regarder dans les fichier html quel fonction appelle le bouton ou si c'est un event handler vous devrez pouvoir trouver la fonction dans le fichier du module handler de l'onglet courant.
 
 ### Ajouts de fonctionnalités 
-Ajouter une fonctionnalité à un onglet existant est assez simple, vous pouvez rajouter uu
-Si vous souhaitez ajouter une fonctionnalité à un onglet existant par exemple,
+Ajouter une fonctionnalité à un onglet existant est assez simple, vous pouvez rajouter votre fonction dans le module correspondant à l'onglet et ensuite par exemple rajouter un bouton dans le fichier html qui appelle votre fonction ou utiliser la méthode init des modules handler pour ajouter votre fonction à un évènement.
 
 ### Création "d'onglets"
 Si vous souhaiter créer votre propre
