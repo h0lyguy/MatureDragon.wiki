@@ -40,3 +40,8 @@ Toutes les requêtes sont défini dans le fichier EnumHelper.js permettant la cr
 ### Module EnumHelper
 
 Le module EnumHelper est un tableau contenant des informations nécessaire au fonctionnement de l'application. Il contient la liste de toutes les requêtes défini par leur nom et contient aussi la liste des handlers pour les onglets.
+
+
+### Module utils
+
+Le module utils contient des fonctions qui n'ont pas de place ailleurs et sont du type utilitaire. L'une des fonction les plus utiles est la fonction `typesetMath()` qui permet d'appeler MathJax pour convertir le texte LaTex de la page.
