@@ -12,14 +12,6 @@ Si electron est installé globalement.
 
 ### Compilation/Déploiement
 
-Si vous êtes sur linux et que vous n'avez pas supprimer le contenu du dossier node_modules :
-
-`./build.sh -default`
-
-Pour l'usage du script : `./build.sh`
-
-Si vous n'êtes pas sur linux ou que vous avez supprimer le contenu du dossier node_modules :
-
 Installer electron-packager :
 
 `npm install electron-packager --save-dev`
