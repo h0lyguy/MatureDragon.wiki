@@ -20,6 +20,8 @@ Le plus souvent une fonctionnalité du client est lier à un bouton ou un évèn
 
 # Ajouts de fonctionnalités
 
+http://www.supinfo.com/articles/single/1498-creer-une-api-java-avec-jersey-jackson
+
 Ajouter une fonctionnalité à un onglet existant est assez simple, vous pouvez rajouter votre fonction dans le module correspondant à l'onglet et ensuite par exemple rajouter un bouton dans le fichier html qui appelle votre fonction ou utiliser la méthode init des modules handler pour ajouter votre fonction à un évènement.
 
 # Création "d'onglets"
