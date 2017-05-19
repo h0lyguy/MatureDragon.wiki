@@ -14,26 +14,30 @@ Tous les fichier javascript sont exporter sous forme de module, les fichiers qui
 
 Pour plus d'informations sur ce que fait tel ou tel fichier la documentation du code source explique tout ce qu'il faut savoir.
 
-# Modification des fonctionnalités
+# Modification d'une requête
 
-Le plus souvent une fonctionnalité du client est lier à un bouton ou un évènement (click, ipc..), si vous souhaitez modifié une fonctionnalité déjà existante il vous faut trouver la fonction qui est responsable de la fonctionnalité, pour ça si c'est un bouton vous pouvez regarder dans les fichier html quel fonction appelle le bouton ou si c'est un event handler vous devrez pouvoir trouver la fonction dans le fichier du module handler de l'onglet courant.
+# Ajouts d'une requête 
 
-# Ajouts de fonctionnalités
+L'ajout d'une requête est plutôt simple. Pour cela il suffit de créer une classe dans le package apide la forme suivante : 
 
-http://www.supinfo.com/articles/single/1498-creer-une-api-java-avec-jersey-jackson
+````
+import javax.ws.rs.GET;
+import javax.ws.rs.POST;
+import javax.ws.rs.Path;
+import javax.ws.rs.PathParam;
+import javax.ws.rs.Produces;
+import javax.ws.rs.core.MediaType;
 
-Ajouter une fonctionnalité à un onglet existant est assez simple, vous pouvez rajouter votre fonction dans le module correspondant à l'onglet et ensuite par exemple rajouter un bouton dans le fichier html qui appelle votre fonction ou utiliser la méthode init des modules handler pour ajouter votre fonction à un évènement.
+@Path("/monurl")
+public class requete {
 
-# Création "d'onglets"
+    @GET
+    @Path("/{id}")
+    @Produces()
+    public String answer( @PathParam("id") int id ) {
+        return "Mon message lié a l'id";
+    }    
+}
+````
 
-Si vous souhaiter créer un nouvelle onglet il faut savoir quelques choses.
-
-Le fichier html de votre onglet doit ce trouver dans le dossier html. Ce fichier sera append à l'élément <div class="main"> du fichier index.html.
-
-Lorsque vous avez créer votre fichier html il faut rajouter une requête dans le module EnumHelper pour charger votre fichier html. Pour ce faire aller dans le fichier EnumHelper.js et rajouter votre requête dans l'objet EnumHelper.REQUESTS vous pouvez copier coller un requête déjà existante et changer le nom de la requête et le nom du fichier html charger.
-
-Maintenant que votre requête est créer vous pouvez charger votre onglet en utilisant la fonction requestHtml('NOM_DE_LA_REQUETE') du module Application.
-
-Pour le moment votre onglet n'a pas d'handler pour en ajouter un créer un script dans js/handler/monongletHandler.js ce script doit obligatoirement disposer d'une méthode init() qui est appeler par le module Application à chaque fois qu'un onglet qui possède un handler est charger, la méthode unload() est appeler à chaque fois qu'un nouvel onglet est charger pour décharger le module précédent, contrairement à init() cette fonction est facultative.
-
-Une fois votre handler créer il faut lui aussi l'ajouter au module EnumHelper pour qu'il soit charger automatiquement, comme pour votre requête aller dans le fichier EnumHelper.js et rajouter votre handler dans l'objet EnumHelper.TABS.
+On peut retrouver un tutoriel plus complet qui explique même comment faire pour implémenter son propre serveur [ici](http://www.supinfo.com/articles/single/1498-creer-une-api-java-avec-jersey-jackson)
