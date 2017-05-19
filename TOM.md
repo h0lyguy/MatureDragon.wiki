@@ -9,5 +9,24 @@ On peut expliquer son fonctionnement de la façon suivante : le serveur va cherc
 Et enfin TOM va générer une liste de toutes les variantes possible qu’il va renvoyer au serveur. Graĉe à cette liste de variante le serveur va pouvoir agrandir la liste de règles applicables sur l’expression initiale avec les règles applicables sur les variantes.
 
 # Installation
+Il n'est pas la peine d'installer tom pour pouvoir utiliser ou modifier cette branche du serveur. L'extension de langage tom est présente dans la version serverTom sous forme de .jar et de fichier de configuration.
+Malgré tout vous trouverez la méthode d'installation [ici](http://tom.loria.fr/wiki/index.php5/Documentation:Installation).
 
-_Explication de comment t'installe cet horreur_
+Pour obtenir la branche expérimental TOM il suffit de lancer : 
+
+> git clone -b serverTom https://github.com/huacayacauh/LatexDragon.git
+
+Le fonctionnement est le même que celui du serveur classique pour le lancer : 
+
+> gradle tomcatrunwar
+
+# Fonctionnement
+Les sources de la surcouche tom sont situées dans le le dossier libredragon/model a la racine du projet.
+Le fichier ExpressionApi.t contient tout les éléments tom du programme. Celui-ci va être utilisé pour générer la classe ExpressionApi.java a l'intérieur du package model.
+Celle - ci peut être utilisé de la façon suivante:
+> ExpressionApi a = new ExpressionApi();
+
+On crée une instance de la machinerie TOM
+> ArrayList<Expression> liste = a.run(expression);
+
+On fournit une expression et elle nous rend une liste de ses varaintes.
