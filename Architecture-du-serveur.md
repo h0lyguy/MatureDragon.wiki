@@ -19,7 +19,7 @@ Ce package permet de créer la grammaire du rule parser. Cette grammaire sera ut
 Le serveur dispose d'un système de sessions représentant chaque partie en cours et donc permet aussi a plusieurs clients de se connecter au serveur en même temps et chacun disposant d'une partie indépendante.
 
 Le centre de ce module est la classe `Data` qui s'occupe de la gestion des sessions.
-Ensuite les classes `ApplyRule`, `GameState`, `CreateTheorem`, `FormulaList`, `RulesList`, `ServerStatus`, `Resume` et `Start` contiennent les méthodes s'occupant de réceptionner les requêtes du client et les traiter (pour plus d'info sur les [requêtes](https://github.com/huacayacauh/LatexDragon/wiki/Requ%C3%AAtes-cot%C3%A9-Serveur)).
+Ensuite les classes `ApplyRule`, `GameState`, `CreateTheorem`, `FormulaList`, `RulesList`, `ServerStatus`, `Resume` et `Start` contiennent les méthodes s'occupant de réceptionner les requêtes du client et les traiter (pour plus d'info sur les [requêtes](https://github.com/huacayacauh/LatexDragon/wiki/Requ%C3%AAtes-côt%C3%A9-Serveur)).
 
 
 ![Architecture du Serveur](https://drive.google.com/uc?export=view&id=0BwI3BqLCkW55b0pNVmNhZm9vYms)
