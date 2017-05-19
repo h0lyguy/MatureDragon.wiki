@@ -6,15 +6,9 @@ Le serveur utilise TomcatApache ainsi que l'api Jersey il est peut être intére
 
 # S'y retrouver dans le code
 
-Le client utilise une architecture sous forme "d'onglets" indépendant les uns des autres avec pour points commun l'objet Application.
-
-Les fichier dans le dossier js/handlers sont les fichier qui contiennent toutes les fonctions utilisé par les onglets. Le dossier html contient tous les fichier html des différents onglets.
-
-Tous les fichier javascript sont exporter sous forme de module, les fichiers qui commence par une majuscule sont des classes (elles aussi exporter sous forme de module). Vous pouvez accéder au contenu de n'importe quel module en faisant un const module = require('monmodule').
-
-Pour plus d'informations sur ce que fait tel ou tel fichier la documentation du code source explique tout ce qu'il faut savoir.
-
-# Modification d'une requête
+Hormis la branche TOM toutes les sources du programme ce trouve dans le dossier src/main/java/libreDragon/
+une explication de la composition de ces sources ce trouve [ici](https://github.com/huacayacauh/LatexDragon/wiki/Architecture-du-serveur). 
+Donc si vous voulez ajouter ou modifier le comportement des requêtes vous devez vous orienter vers le package api. Par contre si vous voulez modifier la génération de l'objet graphique là il faudra aller dans le package latexParser. Pour la lecture des fichier de configuration comme le fichier de règles vous devez vous tourner vers le package ruleParser. Et enfin si vous voulez modifier le comportement ou la façon de traiter les expression en mémoire il faudra aller jusqu'au package model.
 
 # Ajouts d'une requête 
 
@@ -39,5 +33,6 @@ public class requete {
     }    
 }
 ````
+Cette classe représente une requête disponible a l'url : http://localhost:8080/LibreDragon/api/monurl . Elle nécessite un argument passer a l'aide de l'url par exemple si le client fais la requête http://localhost:8080/LibreDragon/api/monurl/5 id sera égal à 5. Vous n'avez plus cas prévoir un traitement dans la méthode answer. 
 
-On peut retrouver un tutoriel plus complet qui explique même comment faire pour implémenter son propre serveur [ici](http://www.supinfo.com/articles/single/1498-creer-une-api-java-avec-jersey-jackson)
+On peut retrouver un tutoriel plus complet qui explique même comment faire pour implémenter son propre serveur [ici](http://www.supinfo.com/articles/single/1498-creer-une-api-java-avec-jersey-jackson).
