@@ -2,7 +2,7 @@
 
 Cloner le dépôt :
 
-`git clone -b client https://github.com/h0lyguy/MatureDragon.git`
+`git clone -b master https://github.com/h0lyguy/MatureDragon.git`
 
 # Installation du client
 
