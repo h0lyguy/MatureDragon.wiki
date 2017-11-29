@@ -4,7 +4,7 @@ Le serveur se compose de 5 module dont deux fortement lié.
 
 ## Model
 Le package model contient le « backend » du serveur c’est à dire le système de gestion d’équation.
-Ce système permet de représenter en mémoire une équation et d’appliquer sur celles- ci des règle de réécriture définis par l’utilisateur. Vous trouverez plus d’information sur le sytème d’équation et sur l’application de règles saisie par l’utilisateur [ici](https://github.com/huacayacauh/LatexDragon/wiki/Fonctionnement-du-projet).
+Ce système permet de représenter en mémoire une équation et d’appliquer sur celles- ci des règle de réécriture définis par l’utilisateur. Vous trouverez plus d’information sur le sytème d’équation et sur l’application de règles saisie par l’utilisateur [ici](https://github.com/h0lyguy/MatureDragon/wiki/Fonctionnement-du-projet).
 
 ## LatexParser
 Ce module permet au serveur de générer des objet graphique à partir des expressions obtenus avec le module Model. Il permet de faire le pont entre des expressions représenté en mémoire dans le serveur et une chaîne de caractères compréhensible par MathJax.
