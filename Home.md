@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki de LatexDragon 
+# Bienvenue sur le wiki de MatureDragon 
 ### (aussi appelé LibreDragon)
 
 * [Qu'est-ce que LatexDragon ?](https://github.com/huacayacauh/LatexDragon/wiki/FAQ)
