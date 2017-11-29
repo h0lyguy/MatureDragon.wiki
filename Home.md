@@ -1,8 +1,8 @@
 # Bienvenue sur le wiki de MatureDragon 
 ### (aussi appelé LibreDragon)
 
-* [Qu'est-ce que LatexDragon ?](https://github.com/huacayacauh/LatexDragon/wiki/FAQ)
-* [Manuel d'installation](https://github.com/huacayacauh/LatexDragon/wiki/Manuel-d'installation)
+* [Qu'est-ce que LatexDragon ?](https://github.com/h0lyguy/MatureDragon/wiki/FAQ)
+* [Manuel d'installation](https://github.com/h0lyguy/MatureDragon/wiki/Manuel-d'installation)
 * [Manuel d'utilisation](https://github.com/huacayacauh/LatexDragon/wiki/Manuel-d'utilisation)
 * [Client](https://github.com/huacayacauh/LatexDragon/wiki/Client)
 * [API LatexDragon](https://github.com/huacayacauh/LatexDragon/wiki/API-LatexDragon)
