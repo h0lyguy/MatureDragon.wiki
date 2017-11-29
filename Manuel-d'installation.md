@@ -1,11 +1,13 @@
+# Récupération de l application client/server
+
+Cloner le dépôt :
+
+`git clone -b client https://github.com/h0lyguy/MatureDragon.git`
+
 # Installation du client
 
 ### Prérequis
 [Node.js](https://nodejs.org/en/)
-
-Cloner le dépôt :
-
-`git clone -b client https://github.com/Jean-Phillipe/LatexDragon`
 
 Installer electron :
 
@@ -13,8 +15,7 @@ Installer electron :
 
 # Installation du serveur
 
-`git clone -b server https://github.com/Jean-Phillipe/LatexDragon`
-
+Se placer avec un terminal dans le dossier du serveur.
 Compiler avec :
 `gradle build`
 
