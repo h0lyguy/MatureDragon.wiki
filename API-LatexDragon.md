@@ -5,4 +5,4 @@ Pour générer un serveur HTTP efficace nous avons utilisé Apache Tomcat qui a 
 * [Architecture du serveur](https://github.com/h0lyguy/MatureDragon/wiki/Architecture-du-serveur)
 * [Requêtes coté serveur](https://github.com/h0lyguy/MatureDragon/wiki/Requ%C3%AAtes-c%C3%B4t%C3%A9-Serveur)
 * [Objets JSON](https://github.com/h0lyguy/MatureDragon/wiki/Objets-JSON)
-* [Continuer le développement, par où commencer ?(https://github.com/h0lyguy/MatureDragon/wiki/D%C3%A9veloppement-du-serveur)
+* [Continuer le développement, par où commencer ?](https://github.com/h0lyguy/MatureDragon/wiki/D%C3%A9veloppement-du-serveur)
