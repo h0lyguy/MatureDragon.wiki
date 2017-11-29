@@ -7,7 +7,7 @@ Le serveur utilise TomcatApache ainsi que l'api Jersey il est peut être intére
 # S'y retrouver dans le code
 
 Hormis la branche TOM toutes les sources du programme ce trouve dans le dossier src/main/java/libreDragon/
-une explication de la composition de ces sources ce trouve [ici](https://github.com/huacayacauh/LatexDragon/wiki/Architecture-du-serveur). 
+une explication de la composition de ces sources ce trouve [ici](https://github.com/h0lyguy/MatureDragon/wiki/Architecture-du-serveur). 
 Donc si vous voulez ajouter ou modifier le comportement des requêtes vous devez vous orienter vers le package api. Par contre si vous voulez modifier la génération de l'objet graphique là il faudra aller dans le package latexParser. Pour la lecture des fichier de configuration comme le fichier de règles vous devez vous tourner vers le package ruleParser. Et enfin si vous voulez modifier le comportement ou la façon de traiter les expression en mémoire il faudra aller jusqu'au package model.
 
 # Ajouts d'une requête 
