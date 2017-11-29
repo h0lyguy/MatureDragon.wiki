@@ -14,4 +14,4 @@ Exemple de communication client/serveur pour la création d'une partie :
 
 ![Communication](https://drive.google.com/uc?export=view&id=0BwI3BqLCkW55ZDI1UnhWWGphNDg)
 
-Pour plus d'information sur les objets JSON consulter la page consacrer aux [objets JSON](https://github.com/huacayacauh/LatexDragon/wiki/Objets-JSON)
+Pour plus d'information sur les objets JSON consulter la page consacrer aux [objets JSON](https://github.com/h0lyguy/MatureDragon/wiki/Objets-JSON)
