@@ -7,15 +7,15 @@
 ### Prérequis
 [Node.js](https://nodejs.org/en/)
 
-Installer electron :
+Installer electron :  
 Se placer dans le répertoire du client ( LatexDragon-client )
 Exécuter la commande : 
-`npm install electron --save-dev`
+`npm install electron --save-dev`  
 Cette commande installera electron LOCALEMENT en créant le fichier node_modules dans le répertoire courant.
 Si vous obtenez une erreur lors de cette installation, vérifier que vous possédez bien la dernière version de Nodejs/npm.
 
 # Installation du serveur
-Se plalcer dans le répertoire du serveur : LatexDragon-server
+Se placer dans le répertoire du serveur : LatexDragon-server  
 Compiler avec :
 `gradle build`
 
