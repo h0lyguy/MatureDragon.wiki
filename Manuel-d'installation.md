@@ -3,7 +3,6 @@
 `git clone -b master https://github.com/h0lyguy/MatureDragon.git`
 
 # Installation du client
-
 ### Prérequis
 [Node.js](https://nodejs.org/en/)
 
