@@ -9,7 +9,7 @@
 
 Installer electron :  
 Se placer dans le répertoire du client ( LatexDragon-client )
-Exécuter la commande : 
+Exécuter la commande :  
 `npm install electron --save-dev`  
 Cette commande installera electron LOCALEMENT en créant le fichier node_modules dans le répertoire courant.
 Si vous obtenez une erreur lors de cette installation, vérifier que vous possédez bien la dernière version de Nodejs/npm.
